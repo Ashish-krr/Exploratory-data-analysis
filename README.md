@@ -1,0 +1,1 @@
+show case diffrent type of graph
